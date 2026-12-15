@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja" data-theme-default="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>物理公式で作ったクリスマスツリー — 30 秒無音モーショングラフィックの解剖</title>
+<meta name="description" content="rea-video で分解した X(@stocktrader) の 30 秒縦型クリップ：物理公式でできたツリー、単一の静止構図、音声なし、コード/テンプレート描画推定 75%。">
+<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="ko" href="https://dogebi.github.io/x-sovereign-mind-1212/">
+<link rel="alternate" hreflang="en" href="https://dogebi.github.io/x-sovereign-mind-1212/en/">
+<link rel="alternate" hreflang="zh" href="https://dogebi.github.io/x-sovereign-mind-1212/zh/">
+<link rel="alternate" hreflang="ja" href="https://dogebi.github.io/x-sovereign-mind-1212/ja/">
+<link rel="alternate" hreflang="x-default" href="https://dogebi.github.io/x-sovereign-mind-1212/">
+</head><body>
+<div class="topbar"><div class="wrap"><span>動画解剖ノート · X クリップ / 2026.12.15</span><span class="right"><button class="themebtn" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="moon" aria-hidden="true"></span><span class="sun" aria-hidden="true"></span></button><span class="langs"><a href="../">KO</a><a href="../en/">EN</a><a href="../zh/">中文</a><a class="on" href="../ja/">日本語</a></span></span></div></div>
+<header class="wrap"><div class="hero"><div>
+<p class="kicker">動画解剖ノート · X クリップ</p>
+<h1>公式で作った<br>クリスマスツリー<br><em>30 秒 · 無音 · コード描画</em></h1>
+<p class="lede">黒い画面に星、電球、緑のガーランドを巻いた三角形のツリー — ただしツリーを形づくるのは飾りではなく、二十数行の物理公式だ。30 秒間カットも声もなく、光だけが細かく瞬く。rea-video による分解結果。</p>
+</div><dl class="hero-meta">
+<dt>元動画</dt><dd>The Sovereign Mind (@stocktrader)<br>X · 2026-12-12</dd>
+<dt>公開</dt><dd>2026-12-12 · 0:30 · 1080×1440</dd>
+<dt>対象</dt><dd>物理公式ツリー · モーショングラフィック · コード描画推定 · 無音</dd>
+</dl></div></header>
+<div class="wrap"><div class="shell"><aside class="toc">
+<div class="toc-title">目次</div>
+<a href="#s1">概要</a>
+<a href="#s2">画面構成</a>
+<a href="#s3">動き</a>
+<a href="#s4">制作の手がかり</a>
+<a href="#s5">色</a>
+<a href="#s6">仕様</a>
+<a href="#s7">出典</a>
+</aside><main>
+<section id="s1"><h2><span class="num">01</span>概要</h2>
+<p>30 秒の縦型クリップ 1 本。カット 0 回、音声トラックなし。最初から最後まで同じ構図で、星と電球が瞬くことだけが毎秒平均 3.9 の小さなフレーム差分を生む。</p>
+<div class="kpis">
+<div class="kpi"><span class="v">30.0 秒</span><span class="k">動画の長さ</span></div>
+<div class="kpi"><span class="v">1 ショット</span><span class="k">ショット 1 · カット 0</span></div>
+<div class="kpi"><span class="v">無音</span><span class="k">音声トラックなし</span></div>
+<div class="kpi"><span class="v">1080×1440</span><span class="k">30fps · H.264 4.1Mbps</span></div>
+</div>
+<p class="small">数値は ffprobe・フレーム分析と分析時点の rea-video 分解による。</p>
+</section>
+<section id="s2"><h2><span class="num">02</span>画面構成</h2>
+<p>上から下へ：十字の光を放つ金色の星、緑のガーランドを巻いた三角形の公式ツリー。力学（U=mgh、F=ma、K=½mv²）、電磁気（∇·E=ρ/ε₀、∇×B）、熱力学（pV=nRT、ΔU=Q−W）、相対論（E=mc²、γ、E²=(pc)²+(mc²)²）、量子（iħ∂ψ/∂t=Ĥψ、ΔxΔp≥ħ/2）、アインシュタイン場の方程式まで、古典力学から一般相対論まで並ぶ。</p>
+<p>ツリーの下、金色の大きな括弧の中にニュートンの 3 法則 — ΣF=0 ⇒ v=const、F=ma、F₁₂=−F₂₁。星・電球・ガーランドの淡い光は描画されたグローで、フレームにウォーターマークやアカウント名はない。</p>
+<figure><img src="../assets/frames/f_0.1.jpg" alt="開始フレーム — 星とツリー" width="1080" height="1440"><figcaption><b>00:00.1</b> 開始フレーム — 星とツリー</figcaption></figure>
+<figure><img src="../assets/frames/f_10.jpg" alt="中間フレーム — 公式配置は同じ" width="1080" height="1440"><figcaption><b>00:10</b> 中間フレーム — 公式配置は同じ</figcaption></figure>
+<figure><img src="../assets/frames/f_20.jpg" alt="後半フレーム — 電球の位置だけ微動" width="1080" height="1440"><figcaption><b>00:20</b> 後半フレーム — 電球の位置だけ微動</figcaption></figure>
+<figure><img src="../assets/frames/f_29.8.jpg" alt="最終フレーム — 構図に変化なし" width="1080" height="1440"><figcaption><b>00:29.8</b> 最終フレーム — 構図に変化なし</figcaption></figure>
+</section>
+<section id="s3"><h2><span class="num">03</span>動き</h2>
+<p>2fps でサンプリングした隣接フレーム差分は 3.43（4 秒）から 4.45（23 秒）の間でほぼ一定。カットやカメラ移動はなく、星の光と電球の細かい瞬きが差分を作る。つまり「静止画 + 瞬きレイヤー」の構造。</p>
+<figure><img src="../assets/svg/ja/curve.svg" alt="動き" width="1400" height="760"><figcaption><b>FRAME DELTA</b> 曲線は 2fps サンプル（270×360 に縮小）の隣接フレーム平均絶対差、0–255 スケール。</figcaption></figure>
+</section>
+<section id="s4"><h2><span class="num">04</span>制作の手がかり</h2>
+<p>rea-video は全体を 1 ショットとみなし、コード/テンプレート描画 75%、3D 描画 16%、AI 生成動画 2% と推定した。根拠はピクセル統計 — 平坦な色面 56%、画素の 95% が 62 色以内、軸に揃ったエッジ 18%。写真・3D 表面・AI 映像よりベクター/テンプレート寄りの特徴だ。</p>
+<p>OCR は 40 本のテキストトラック（公式行）を検出し、登場はハードイン 18 回・フェードイン 6 回・タイプオン 2 回・スケールポップ 1 回・スライドイン 1 回。再現経路はコード描画 — Remotion や HTML でテキストとレイアウトを再構築すれば 100% 制御でき、生成モデルは不要。</p>
+<p class="small">rea-video decompose は --no-stems --no-asr で実行。音声トラックがないため音声分析は対象外。</p>
+</section>
+<section id="s5"><h2><span class="num">05</span>色</h2>
+<p>t=15 秒のフレームで 90.9% がほぼ黒、明度 18% 超の画素は 9.1% だけ。その光の色相はアンバー/ゴールド 31.3%、グリーン/ティール 29.7%、シアン/ブルー 19.9%、ホワイト/グレー 8.7%、レッド/ピンク 4.2%、その他 6.2%。星と括弧はアンバー、ガーランドと電球は緑・ティール・シアン、公式はクリーム色の白。</p>
+<figure><img src="../assets/svg/ja/palette.svg" alt="色" width="1400" height="760"><figcaption><b>PALETTE</b> 色相分類は HSV による近似。14% 未満の色は下の凡例に表示。</figcaption></figure>
+</section>
+<section id="s6"><h2><span class="num">06</span>仕様</h2>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>長さ</td><td>30.000 秒</td></tr><tr><td>解像度 · fps</td><td>1080×1440 · 30fps</td></tr><tr><td>コーデック · ビットレート</td><td>H.264 · 約 4.1 Mbps</td></tr><tr><td>ファイルサイズ</td><td>14.7 MB (15,419,263 bytes)</td></tr><tr><td>音声</td><td>なし — 映像ストリーム 1 本のみ</td></tr><tr><td>公開</td><td>2026-12-12 · X (@stocktrader)</td></tr><tr><td>公開指標</td><td>再生 1,008 · いいね 15 · コメント 2 · リポスト 0</td></tr><tr><td>元 URL</td><td>x.com/stocktrader/status/2131758356864160121（メディア id 2131758185799192576）</td></tr></tbody></table></div>
+</section>
+<section id="s7"><h2><span class="num">07</span>出典</h2>
+<p>動画とフレームの権利は投稿者 The Sovereign Mind(@stocktrader) に帰属する。本ページは数値と画面を引用した解剖ノートで、元の mp4 はホストしない。権利者の要請があれば削除する。</p>
+<p>ソーシャルクリップには字幕・チャプターがなく、この動画には音声トラック自体がないため、スクリプト節は設けていない。使用ツール：yt-dlp（取得・メタデータ）、ffprobe/ffmpeg（仕様・フレーム・変化曲線）、rea-video decompose（ショット分解・パッケージ OCR）。</p>
+<p><a href="https://x.com/stocktrader/status/2131758356864160121" target="_blank" rel="noopener">元ポスト（X）</a></p>
+</section>
+</main></div></div>
+<footer><div class="wrap">
+<div>元動画：The Sovereign Mind (@stocktrader) · X, 2026-12-12<br>영상 해부 · 정리 dogebi</div><div>分析：yt-dlp · ffmpeg · rea-video (--no-stems --no-asr)<br>2026.12.15</div>
+</div></footer>
+<script>window.LANG="ja";</script>
+<script src="../theme.js" defer></script>
+<script>
+document.documentElement.style.scrollBehavior="auto";
+const links=[...document.querySelectorAll("aside.toc a")];
+const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id));}),{rootMargin:"-15% 0px -70% 0px"});
+secs.forEach(s=>obs.observe(s));
+</script></body></html>

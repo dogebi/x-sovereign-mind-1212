@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme-default="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Christmas tree made of physics formulas — 30 s silent motion graphic teardown</title>
+<meta name="description" content="Teardown of a 30-second vertical X clip (@stocktrader) decomposed with rea-video: a tree built from physics formulas, one static composition, no audio, code/template render estimate 75%.">
+<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="ko" href="https://dogebi.github.io/x-sovereign-mind-1212/">
+<link rel="alternate" hreflang="en" href="https://dogebi.github.io/x-sovereign-mind-1212/en/">
+<link rel="alternate" hreflang="zh" href="https://dogebi.github.io/x-sovereign-mind-1212/zh/">
+<link rel="alternate" hreflang="ja" href="https://dogebi.github.io/x-sovereign-mind-1212/ja/">
+<link rel="alternate" hreflang="x-default" href="https://dogebi.github.io/x-sovereign-mind-1212/">
+</head><body>
+<div class="topbar"><div class="wrap"><span>VIDEO TEARDOWN · X CLIP / 2026.12.15</span><span class="right"><button class="themebtn" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="moon" aria-hidden="true"></span><span class="sun" aria-hidden="true"></span></button><span class="langs"><a href="../">KO</a><a class="on" href="../en/">EN</a><a href="../zh/">中文</a><a href="../ja/">日本語</a></span></span></div></div>
+<header class="wrap"><div class="hero"><div>
+<p class="kicker">VIDEO TEARDOWN · X CLIP</p>
+<h1>A tree built<br>from formulas<br><em>30 s · silent · code render</em></h1>
+<p class="lede">A star, bulbs and a green garland on a triangular tree against black — except the tree is not made of ornaments but of about twenty lines of physics formulas. For thirty seconds there is no cut and no voice; only light twinkles densely. This is the rea-video decomposition.</p>
+</div><dl class="hero-meta">
+<dt>Source</dt><dd>The Sovereign Mind (@stocktrader)<br>X · 2026-12-12</dd>
+<dt>Published</dt><dd>2026-12-12 · 0:30 · 1080×1440</dd>
+<dt>Subject</dt><dd>physics-formula tree · motion graphic · code-render estimate · silent</dd>
+</dl></div></header>
+<div class="wrap"><div class="shell"><aside class="toc">
+<div class="toc-title">Contents</div>
+<a href="#s1">At a glance</a>
+<a href="#s2">Scene composition</a>
+<a href="#s3">Motion</a>
+<a href="#s4">How it was made</a>
+<a href="#s5">Colour</a>
+<a href="#s6">Specs</a>
+<a href="#s7">Source</a>
+</aside><main>
+<section id="s1"><h2><span class="num">01</span>At a glance</h2>
+<p>One 30-second vertical clip. Zero cuts, no audio track. The composition is identical from first frame to last; only the star and bulbs twinkle, producing a small frame delta of 3.9 on average.</p>
+<div class="kpis">
+<div class="kpi"><span class="v">30.0 s</span><span class="k">running time</span></div>
+<div class="kpi"><span class="v">1 shot</span><span class="k">one shot · zero cuts</span></div>
+<div class="kpi"><span class="v">Silent</span><span class="k">no audio track</span></div>
+<div class="kpi"><span class="v">1080×1440</span><span class="k">30 fps · H.264 4.1 Mbps</span></div>
+</div>
+<p class="small">Figures from ffprobe, frame analysis and the rea-video decomposition at analysis time.</p>
+</section>
+<section id="s2"><h2><span class="num">02</span>Scene composition</h2>
+<p>Top to bottom: a golden star with cross-shaped rays, a triangle of formulas wrapped in a green garland, the trunk. Mechanics (U=mgh, F=ma, K=½mv²), electromagnetism (∇·E=ρ/ε₀, ∇×B), thermodynamics (pV=nRT, ΔU=Q−W), relativity (E=mc², γ, E²=(pc)²+(mc²)²), quantum (iħ∂ψ/∂t=Ĥψ, ΔxΔp≥ħ/2) and the Einstein field equation — classical mechanics through general relativity.</p>
+<p>Below the tree, large gold parentheses hold Newton&#x27;s three laws: ΣF=0 ⇒ v=const, F=ma, F₁₂=−F₂₁. The glow on the star, bulbs and garland is rendered; there is no watermark or account handle in the frame.</p>
+<figure><img src="../assets/frames/f_0.1.jpg" alt="Opening frame — star and tree, first composition" width="1080" height="1440"><figcaption><b>00:00.1</b> Opening frame — star and tree, first composition</figcaption></figure>
+<figure><img src="../assets/frames/f_10.jpg" alt="Mid frame — formula layout unchanged" width="1080" height="1440"><figcaption><b>00:10</b> Mid frame — formula layout unchanged</figcaption></figure>
+<figure><img src="../assets/frames/f_20.jpg" alt="Late frame — only bulb positions shift slightly" width="1080" height="1440"><figcaption><b>00:20</b> Late frame — only bulb positions shift slightly</figcaption></figure>
+<figure><img src="../assets/frames/f_29.8.jpg" alt="Final frame — no compositional change" width="1080" height="1440"><figcaption><b>00:29.8</b> Final frame — no compositional change</figcaption></figure>
+</section>
+<section id="s3"><h2><span class="num">03</span>Motion</h2>
+<p>Frame delta between adjacent frames sampled at 2 fps stays nearly flat between 3.43 (4 s) and 4.45 (23 s). There is no cut or camera move; instead the star&#x27;s rays and bulbs twinkle densely, which is what moves the delta. In other words: a still image plus a twinkle layer.</p>
+<figure><img src="../assets/svg/en/curve.svg" alt="Motion" width="1400" height="760"><figcaption><b>FRAME DELTA</b> Curve is mean absolute difference of adjacent frames at 2 fps (downscaled to 270×360), on a 0–255 scale.</figcaption></figure>
+</section>
+<section id="s4"><h2><span class="num">04</span>How it was made</h2>
+<p>rea-video treats the clip as a single shot and estimates code/template render at 75%, 3D render 16%, AI-generated video 2%. The evidence is pixel statistics: 56% flat colour blocks, 95% of pixels resolved within 62 colours, 18% axis-aligned edges — signatures of vector or template graphics rather than a photo, 3D surface or AI footage.</p>
+<p>OCR captured 40 text tracks (formula lines), with entrances counted as hard in ×18, fade in ×6, type-on ×2, scale pop ×1, slide in ×1. The remake route is code render: rebuild the text tracks and layout in Remotion or HTML for complete control with no generative model.</p>
+<p class="small">rea-video decompose ran with --no-stems --no-asr; there is no audio track, so speech analysis does not apply.</p>
+</section>
+<section id="s5"><h2><span class="num">05</span>Colour</h2>
+<p>In the frame at t=15 s, 90.9% is near-black and only 9.1% of pixels are brighter than 18%. The hue split of that light: amber/gold 31.3%, green/teal 29.7%, cyan/blue 19.9%, white/grey 8.7%, red/pink 4.2%, other 6.2%. Star and brackets are amber, garland and bulbs green, teal and cyan, formulas cream white.</p>
+<figure><img src="../assets/svg/en/palette.svg" alt="Colour" width="1400" height="760"><figcaption><b>PALETTE</b> Hue classes are approximate (HSV hue); segments below 14% are listed in the legend.</figcaption></figure>
+</section>
+<section id="s6"><h2><span class="num">06</span>Specs</h2>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>Length</td><td>30.000 s</td></tr><tr><td>Resolution · fps</td><td>1080×1440 · 30 fps</td></tr><tr><td>Codec · bitrate</td><td>H.264 · about 4.1 Mbps</td></tr><tr><td>File size</td><td>14.7 MB (15,419,263 bytes)</td></tr><tr><td>Audio</td><td>none — a single video stream</td></tr><tr><td>Posted</td><td>2026-12-12 · X (@stocktrader)</td></tr><tr><td>Public metrics</td><td>1,008 views · 15 likes · 2 comments · 0 reposts</td></tr><tr><td>Source URL</td><td>x.com/stocktrader/status/2131758356864160121 (media id 2131758185799192576)</td></tr></tbody></table></div>
+</section>
+<section id="s7"><h2><span class="num">07</span>Source</h2>
+<p>The video and frames belong to the poster, The Sovereign Mind (@stocktrader). This page is a teardown quoting figures and frames and does not host the original mp4. It will be removed on request from the rights holder.</p>
+<p>Social clips have no captions or chapters and this video has no audio track at all, so there is no transcript section. Tools: yt-dlp (download, metadata), ffprobe/ffmpeg (specs, frames, change curve), rea-video decompose (shot breakdown, packaging OCR).</p>
+<p><a href="https://x.com/stocktrader/status/2131758356864160121" target="_blank" rel="noopener">Original post (X)</a></p>
+</section>
+</main></div></div>
+<footer><div class="wrap">
+<div>Source: The Sovereign Mind (@stocktrader) · X, 2026-12-12<br>영상 해부 · 정리 dogebi</div><div>Analysis: yt-dlp · ffmpeg · rea-video (--no-stems --no-asr)<br>2026.12.15</div>
+</div></footer>
+<script>window.LANG="en";</script>
+<script src="../theme.js" defer></script>
+<script>
+document.documentElement.style.scrollBehavior="auto";
+const links=[...document.querySelectorAll("aside.toc a")];
+const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id));}),{rootMargin:"-15% 0px -70% 0px"});
+secs.forEach(s=>obs.observe(s));
+</script></body></html>

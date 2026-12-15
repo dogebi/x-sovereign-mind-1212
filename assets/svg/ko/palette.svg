@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img">
+<rect width="1400" height="760" fill="#0b0f15"/>
+<text x="88" y="72" font-family="JetBrains Mono,monospace" font-size="20" letter-spacing="3" fill="#93a0b1">PALETTE · LIT PIXELS</text>
+<text x="88" y="140" font-family="Instrument Sans,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#eef2f7">빛나는 픽셀의 색 분포</text>
+<text x="88" y="182" font-family="Instrument Sans,Helvetica,Arial,sans-serif" font-size="23" fill="#93a0b1">t=15s 프레임 · 밝기 18% 이상 픽셀만 분류</text>
+<rect x="88.0" y="300" width="361.5" height="120" rx="6" fill="#6ba691"/>
+<text x="269.8" y="374" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="28" font-weight="700" fill="#0b0f15">29.7%</text>
+<rect x="451.5" y="300" width="381.1" height="120" rx="6" fill="#c0a060"/>
+<text x="643.1" y="374" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="28" font-weight="700" fill="#0b0f15">31.3%</text>
+<rect x="834.6" y="300" width="241.6" height="120" rx="6" fill="#5f9fb5"/>
+<text x="956.4" y="374" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="28" font-weight="700" fill="#0b0f15">19.9%</text>
+<rect x="1078.2" y="300" width="49.4" height="120" rx="6" fill="#c46b6b"/>
+<rect x="1129.6" y="300" width="104.5" height="120" rx="6" fill="#d8d4c4"/>
+<rect x="1236.1" y="300" width="73.9" height="120" rx="6" fill="#6e6e6e"/>
+<rect x="88" y="498" width="28" height="28" rx="6" fill="#6ba691"/>
+<text x="132" y="520" font-family="Instrument Sans,Arial,sans-serif" font-size="25" fill="#eef2f7">그린/틸</text>
+<text x="132" y="548" font-family="JetBrains Mono,monospace" font-size="20" fill="#93a0b1">29.7%</text>
+<rect x="508" y="498" width="28" height="28" rx="6" fill="#c0a060"/>
+<text x="552" y="520" font-family="Instrument Sans,Arial,sans-serif" font-size="25" fill="#eef2f7">앰버/골드</text>
+<text x="552" y="548" font-family="JetBrains Mono,monospace" font-size="20" fill="#93a0b1">31.3%</text>
+<rect x="928" y="498" width="28" height="28" rx="6" fill="#5f9fb5"/>
+<text x="972" y="520" font-family="Instrument Sans,Arial,sans-serif" font-size="25" fill="#eef2f7">시안/블루</text>
+<text x="972" y="548" font-family="JetBrains Mono,monospace" font-size="20" fill="#93a0b1">19.9%</text>
+<rect x="88" y="562" width="28" height="28" rx="6" fill="#c46b6b"/>
+<text x="132" y="584" font-family="Instrument Sans,Arial,sans-serif" font-size="25" fill="#eef2f7">레드/핑크</text>
+<text x="132" y="612" font-family="JetBrains Mono,monospace" font-size="20" fill="#93a0b1">4.2%</text>
+<rect x="508" y="562" width="28" height="28" rx="6" fill="#d8d4c4"/>
+<text x="552" y="584" font-family="Instrument Sans,Arial,sans-serif" font-size="25" fill="#eef2f7">화이트/그레이</text>
+<text x="552" y="612" font-family="JetBrains Mono,monospace" font-size="20" fill="#93a0b1">8.7%</text>
+<rect x="928" y="562" width="28" height="28" rx="6" fill="#6e6e6e"/>
+<text x="972" y="584" font-family="Instrument Sans,Arial,sans-serif" font-size="25" fill="#eef2f7">기타</text>
+<text x="972" y="612" font-family="JetBrains Mono,monospace" font-size="20" fill="#93a0b1">6.2%</text>
+<text x="88" y="702" font-family="Instrument Sans,Arial,sans-serif" font-size="21" fill="#93a0b1">프레임의 90.9%는 거의 검정 — 빛은 9.1%에만 있다</text>
+</svg>
